@@ -51,7 +51,7 @@
 
 | Avatar | Banner |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/a4fec56b-850a-472b-9e85-5fa0455726f3" width="160" /><br><sub>Current profile picture of ThongVNMC ˢᵗᵘᵈⁱᵒ</sub> | <img src="https://github.com/user-attachments/assets/943501c7-1cbd-42e8-bd24-c447ecf8b264" width="260" /><br><sub>Current social media profile cover photo for ThongVNMC ˢᵗᵘᵈⁱᵒ</sub> |
+| <img src="https://github.com/user-attachments/assets/a4fec56b-850a-472b-9e85-5fa0455726f3" width="160" /><br><sub>Current profile picture of ThongVNMC </sub> | <img src="https://github.com/user-attachments/assets/943501c7-1cbd-42e8-bd24-c447ecf8b264" width="260" /><br><sub>Current social media profile cover photo for ThongVNMC ˢᵗᵘᵈⁱᵒ</sub> |
 
 ### Logo
 
